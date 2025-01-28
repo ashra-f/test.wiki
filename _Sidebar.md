@@ -1,3 +1,3 @@
 ## Project A
-- [Sprint 1](/Backlog_Refinement)
+- [Sprint 1](/Backlog-Refinement)
 - [Sprint 2](ProjectA/Sprint2)
